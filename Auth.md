@@ -1,11 +1,11 @@
 ## 1. 회원가입 / 로그인 로직을 React Query로 변경한 이유
 
-### 배경 (Wanted)
+****배경
 기존에는 로그인 / 회원가입 로직을 `onSubmit`으로 직접 관리했고, 폼 제출이 완료되면 페이지('/') 이동 또는 Header 컴포넌트 리렌더링을 통해 로그인된 사용자의 프로필을 바로 볼 수 있도록 하고자 했었음
 
 ---
 
-### 문제점 
+****문제점 
 
 Header 컴포넌트에서 로그인 상태 변경을 감지하기 위해 `useEffect`의 의존성 배열에 `data`를 포함시켜 리렌더링을 하려고 했으나, 다음과 같은 문제가 발생함
 
@@ -15,7 +15,7 @@ Header 컴포넌트에서 로그인 상태 변경을 감지하기 위해 `useEff
 
 ---
 
-### 해결 방법
+****해결 방법
 
 로그인 / 회원가입 로직을 **React Query 기반 구조로 변경**함
 
@@ -32,7 +32,7 @@ useQuery({
 
 ---
 
-#### 2) Mutation과 Query의 역할 분리
+****2) Mutation과 Query의 역할 분리
 회원가입 / 로그인과 같은 사용자 액션은 useMutation으로 처리하고, 유저 정보 조회는 useQuery로 분리함
 
 - Mutation
@@ -67,18 +67,17 @@ useEffect(() => {
 }, [isSuccess, data]);
 ```
 
-### +)React Query v5 변경 사항 관련
+****+)React Query v5 변경 사항 관련
 
-기존 **useQuery에서는 onSuccess, onError** 옵션을 통해 성공 / 실패 시 사이드 이펙트를 처리할 수 있었으나, **React Query v5부터 해당 옵션이 제거됨**
+기존 **useQuery에서는 onSuccess, onError** 옵션을 통해 성공 / 실패 시 사이드 이펙트를 처리할 수 있었으나, **React Query v5부터 해당 옵션이 제거됨** 
+(문서 스크린샷)
+<img width="643" height="146" alt="스크린샷 2025-12-29 오후 9 03 14" src="https://github.com/user-attachments/assets/56e31e17-a972-47a0-a723-981d17198ef4" />
 
 이에 따라:
-
 `useMutation` → `onSuccess`, `onError`로 처리
 `useQuery` → `useEffect`를 통한 사이드 이펙트 처리
 
 참고 문서
-<img width="643" height="146" alt="스크린샷 2025-12-29 오후 9 03 14" src="https://github.com/user-attachments/assets/56e31e17-a972-47a0-a723-981d17198ef4" />
-
 Mutation 가이드
 https://tanstack.com/query/latest/docs/framework/react/guides/mutations
 
