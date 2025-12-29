@@ -34,6 +34,7 @@ useQuery({
 ---
 
 **2) Mutation과 Query의 역할 분리**
+
 회원가입 / 로그인과 같은 사용자 액션은 useMutation으로 처리하고, 유저 정보 조회는 useQuery로 분리함
 
 - Mutation
@@ -86,6 +87,7 @@ React Query v5 마이그레이션 (Breaking Changes)
 https://tanstack.com/query/latest/docs/framework/react/guides/migrating-to-v5#breaking-changes
 
 **결과**
+
 - 로그인 / 회원가입 이후 Header 프로필 자동 갱신
 - 상태 흐름 단순화
 - 서버 상태와 UI 로직의 명확한 분리
