@@ -19,7 +19,7 @@ Header 컴포넌트에서 로그인 상태 변경을 감지하기 위해 `useEff
 
 로그인 / 회원가입 로직을 **React Query 기반 구조로 변경**함
 
-#### 1) Query Key 기반 상태 구독
+**1) Query Key 기반 상태 구독**
 React Query의 `queryKey`를 사용하여 해당 키를 구독하는 컴포넌트(Header)가 **최신 유저 데이터로 자동 리렌더링**되도록 구성함
 
 ```ts
