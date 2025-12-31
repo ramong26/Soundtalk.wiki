@@ -91,3 +91,14 @@ https://tanstack.com/query/latest/docs/framework/react/guides/migrating-to-v5#br
 - 로그인 / 회원가입 이후 Header 프로필 자동 갱신
 - 상태 흐름 단순화
 - 서버 상태와 UI 로직의 분리
+
+**Before**
+- 로그인 / 회원가입 로직을 onSubmit + 로컬 상태로 직접 관리
+- 로그인 이후 Header 갱신을 위해 data를 props로 계속 전달
+- useEffect 의존성 관리가 복잡해지고, 누락 시 프로필이 갱신되지 않는 문제 발생
+- 전역적인 “로그인 상태” 흐름을 추적하기 어려웠음
+
+**After**
+- 로그인 / 회원가입을 React Query 기반 서버 상태 관리로 전환
+- Header는 queryKey를 통해 유저 상태를 직접 구독
+- mutation 성공 시 invalidateQueries로 자동 동기화
