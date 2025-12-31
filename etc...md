@@ -59,7 +59,7 @@ export interface InterviewListProps {
 ```
 <img width="243" height="128" alt="스크린샷 2025-12-31 오후 9 16 14" src="https://github.com/user-attachments/assets/5e4493e6-0d29-4b3b-8ea1-b4a5472b1293" />
 
-**결과**
+## 결과
 
 - 불필요한 파일 / 폴더 삭제
 - deps 최소화
