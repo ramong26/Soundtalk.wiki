@@ -86,7 +86,7 @@ https://tanstack.com/query/latest/docs/framework/react/guides/mutations
 React Query v5 마이그레이션 (Breaking Changes)
 https://tanstack.com/query/latest/docs/framework/react/guides/migrating-to-v5#breaking-changes
 
-**결과**
+**## 결과**
 
 - 로그인 / 회원가입 이후 Header 프로필 자동 갱신
 - 상태 흐름 단순화
