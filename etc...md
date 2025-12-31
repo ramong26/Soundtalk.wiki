@@ -64,3 +64,9 @@ export interface InterviewListProps {
 - 불필요한 파일 / 폴더 삭제
 - deps 최소화
 - 간단해진 import 경로
+
+**Before**
+- 컴포넌트 단위는 명확했지만 구조가 과도하게 분산됨  
+
+**After**
+- 재사용 기준에 맞게 통합하여 구조 단순화 및 의존성 감소
