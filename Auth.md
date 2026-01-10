@@ -73,6 +73,7 @@ useEffect(() => {
 
 기존 **useQuery에서는 onSuccess, onError** 옵션을 통해 성공 / 실패 시 사이드 이펙트를 처리할 수 있었으나, **React Query v5부터 해당 옵션이 제거됨** 
 (문서 스크린샷)
+
 <img width="643" height="146" alt="스크린샷 2025-12-29 오후 9 03 14" src="https://github.com/user-attachments/assets/56e31e17-a972-47a0-a723-981d17198ef4" />
 
 이에 따라:
