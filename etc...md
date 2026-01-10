@@ -38,6 +38,7 @@
 </section>
 ```
 <img width="721" height="745" alt="스크린샷 2025-12-31 오후 9 09 30" src="https://github.com/user-attachments/assets/22bfd4fc-9e60-4c54-a85d-59a3c136c728" />
+
 위 사진처럼 적용하여 props 전달을 최소화하고자 함
 
 ---
