@@ -1,3 +1,5 @@
+> _현재 꾸준히 작성중입니다._
+
 Welcome to the Soundtalk wiki!
 # 🎤 Soundtalk Wiki
 
