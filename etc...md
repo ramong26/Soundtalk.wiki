@@ -26,11 +26,11 @@
 **1) 최소한의 파일 생성 및 폴더 생성**
 쓸모없는 섹션 분리 자제
 
-```ts
+```tsx
 <ChartTop5 tracksList={tracksList} />
 ```
 -> 
-```ts
+```tsx
 <section className="lg:mt-24 md:mt-16 mt-12 lg:gap-12 gap-8 lg:mx-auto mx-4 lg:w-fit lg:p-8 md:p-6 p-4 flex md:flex-row flex-col items-center justify-between bg-[#fdfbf7] border-4 border-black shadow-[6px_6px_0px_#000] ">
         <div className=" relative group">
          ...
